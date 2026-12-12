@@ -52,6 +52,7 @@
   --x: max(var(--s), env(safe-area-inset-left), env(safe-area-inset-right));
   --y: max(var(--s), env(safe-area-inset-top), env(safe-area-inset-bottom));
   --screen-gap: var(--xl);
+  --table-name: 36%;
   --dialog-width: 484px;
   --narrow: 340px;
   --map-height: calc(100dvh - 112px);
@@ -761,9 +762,14 @@ nav {
   bottom: var(--l);
 }
 #observe {
+  max-width: calc(100% - var(--l));
   padding: var(--u) var(--s);
   border-radius: var(--r-md);
   white-space: nowrap;
+}
+#watchName {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 #toast {
   position: fixed;
@@ -843,6 +849,36 @@ dialog header {
   font: inherit;
   font-size: var(--small);
   white-space: pre-wrap;
+}
+.opponents {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.opponents :is(td, th) {
+  padding: var(--s) var(--u);
+  text-align: end;
+  overflow-wrap: anywhere;
+  border-bottom: var(--thin) solid var(--line);
+}
+.opponents th {
+  position: sticky;
+  top: calc(-1 * var(--l));
+  background: var(--coal);
+  z-index: var(--z-sticky);
+}
+.opponents th,
+.opponents small {
+  font-size: var(--small);
+  color: var(--muted);
+}
+.opponents small {
+  display: block;
+}
+.opponents :is(td, th):first-child {
+  width: var(--table-name);
+  text-align: start;
 }
 .narrow {
   width: min(var(--narrow), 100vw - var(--xxl));
