@@ -1,0 +1,6 @@
+<svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
+<defs><mask id="cut"><path fill="white" d="M0 0h400v140H0z"/><path d="M-1 66 401 52v3L0 69zM-1 70l401-14v1L0 71z" fill="black"/></mask></defs>
+<g transform="translate(15 0) skewX(-9)" fill="#f3f2e9" mask="url(#cut)">
+<text x="0" y="93" font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="91" font-weight="1000" stroke="#f3f2e9" stroke-width="3" letter-spacing="4">潮汐行动</text></g>
+<path d="M7 113h65l-7 12H0zm76 0h9l-7 12h-9zm216 0h85l-7 12h-85z" fill="#e78815"/>
+<text x="104" y="128" fill="#f3f2e9" font-family="Arial,sans-serif" font-size="25" font-weight="900" letter-spacing="6">TIDELAND</text></svg>
